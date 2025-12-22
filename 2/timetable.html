@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: white;
+        }
+        
+        .container {
+            display: flex;
+        }
+        
+        table {
+            border-collapse: collapse;
+        }
+
+        .container table {
+            margin: 0;
+        }
+        
+        th, td {
+            border: 2px solid #000;
+            padding: 15px 20px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 13px;
+        }
+        
+        th {
+            background-color: #d9d9d9;
+            font-size: 12px;
+            padding: 10px 20px;
+        }
+        
+        .day-column {
+            background-color: #d9d9d9;
+            min-width: 100px;
+        }
+        
+        .sub1 {
+            background-color: #4472C4;
+            color: white;
+        }
+        
+        .sub2 {
+            background-color: #FF9900;
+            color: white;
+        }
+        
+        .sub3 {
+            background-color: #9933FF;
+            color: white;
+        }
+        
+        .sub4 {
+            background-color: #00B050;
+            color: white;
+        }
+        
+        .sub5 {
+            background-color: #FF0000;
+            color: white;
+        }
+        
+        .swa {
+            background-color: #FF0000;
+            color: white;
+        }
+        
+        .seminar, .library, .lab, .counselling {
+            background-color: white;
+        }
+        
+        .empty {
+            background-color: white;
+        }
+        
+        .lunch-label {
+            writing-mode: vertical-rl;
+            text-align: center;
+            background-color: #d9d9d9;
+            font-weight: bold;
+            letter-spacing: 10px;
+            padding: 20px 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>8:30-9:30</th>
+                    <th>9:30-10:30</th>
+                    <th>10:30-11:30</th>
+                    <th>11:30-12:30</th>
+                    <th>12:30-2:00</th>
+                    <th>2:00-3:00</th>
+                    <th>3:00-4:00</th>
+                    <th colspan="3">4:00-5:00</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="day-column">MONDAY</td>
+                    <td class="empty">---</td>
+                    <td class="sub1">SUB1</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub3">SUB3</td>
+                    <td rowspan="6" class="lunch-label">LUNCH</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="counselling">COUNSELLING CLASS</td>
+                </tr>
+                <tr>
+                    <td class="day-column">TUESDAY</td>
+                    <td class="sub1">SUB1</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub3">SUB3</td>
+                    <td class="empty">---</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="library">LIBRARY</td>
+                </tr>
+                <tr>
+                    <td class="day-column">WEDNESDAY</td>
+                    <td class="sub1">SUB1</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="swa">SWA</td>
+                    <td class="empty">---</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td colspan="2" class="lab">LAB</td>
+                    <td class="library">LIBRARY</td>
+                </tr>
+                <tr>
+                    <td class="day-column">THURSDAY</td>
+                    <td class="sub1">SUB1</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub3">SUB3</td>
+                    <td class="empty">---</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="library">LIBRARY</td>
+                </tr>
+                <tr>
+                    <td class="day-column">FRIDAY</td>
+                    <td class="sub1">SUB1</td>
+                    <td class="sub2">SUB2</td>
+                    <td class="sub3">SUB3</td>
+                    <td class="empty">---</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="library">LIBRARY</td>
+                </tr>
+                <tr>
+                    <td class="day-column">SATURDAY</td>
+                    <td class="sub1">SUB1</td>
+                    <td colspan="2" class="seminar">SEMINAR</td>
+                    <td class="empty"></td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="sub4">SUB4</td>
+                    <td class="sub5">SUB5</td>
+                    <td class="library">LIBRARY</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

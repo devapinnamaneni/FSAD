@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Table</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #fff;
+        }
+
+        table {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-collapse: separate;
+            border-spacing: 8px;
+            border: 4px double #333;
+            padding: 8px;
+        }
+
+        th, td {
+            border: 4px double #333;
+            padding: 20px;
+            text-align: center;
+            vertical-align: middle;
+            height: 100px;
+            font-size: 15px;
+            background-color: #fff;
+        }
+
+        th {
+            background-color: #fafafa;
+            font-weight: 600;
+            font-size: 14px;
+            color: #333;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            background-color: #fff;
+        }
+
+        .image-cell {
+            padding: 20px;
+            background-color: #f8f8f8;
+        }
+
+        .image-cell img {
+            max-width: 90px;
+            max-height: 70px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+        }
+
+        button {
+            padding: 8px 18px;
+            font-size: 11px;
+            font-weight: 500;
+            cursor: pointer;
+            border: 1.5px solid #333;
+            background-color: #fff;
+            border-radius: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #333;
+            color: #fff;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>P_ID</th>
+                <th>P_NAME</th>
+                <th>P_COST</th>
+                <th>P_IMAGE</th>
+                <th>UPDATE</th>
+                <th>DELETE</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>111</td>
+                <td>P_ONE</td>
+                <td>10000</td>
+                <td class="image-cell">
+                    <img src="flpkart logo.png" alt="Flipkart">
+                </td>
+                <td><button onclick="updateProduct(111)">UPDATE</button></td>
+                <td><button onclick="deleteProduct(111)">DELETE</button></td>
+            </tr>
+            <tr>
+                <td>222</td>
+                <td>P_TWO</td>
+                <td>20000</td>
+                <td class="image-cell">
+                    <img src="amazon logo.png" alt="Amazon">
+                </td>
+                <td><button onclick="updateProduct(222)">UPDATE</button></td>
+                <td><button onclick="deleteProduct(222)">DELETE</button></td>
+            </tr>
+            <tr>
+                <td>333</td>
+                <td>P_THREE</td>
+                <td>30000</td>
+                <td class="image-cell">
+                    <img src="myntra logo.png" alt="Myntra">
+                </td>
+                <td><button onclick="updateProduct(333)">UPDATE</button></td>
+                <td><button onclick="deleteProduct(333)">DELETE</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        function updateProduct(productId) {
+            alert('Update product with ID: ' + productId);
+            // Add your update logic here
+        }
+
+        function deleteProduct(productId) {
+            if (confirm('Are you sure you want to delete product with ID: ' + productId + '?')) {
+                alert('Product ' + productId + ' deleted!');
+                // Add your delete logic here
+            }
+        }
+    </script>
+</body>
+</html>
